@@ -1,6 +1,6 @@
 # Requirements
 
-Status: first version, 30 December 2026. No student has been interviewed yet, so every requirement here is a proposal to test with classmates.
+Status: first version, 30 December 2026. Only the reply-rate rules BR-01 and BR-02 are in the code so far. No student has been interviewed yet, so every requirement here is a proposal to test with classmates.
 
 ## Problem
 

@@ -4,8 +4,9 @@
 
 - [x] Agree on users, requirements and release boundaries.
 - [x] Compare the technologies and design the data.
-- [ ] Commit the ten Markdown files.
-- [ ] Set up the server, a health check and the tests.
+- [x] Commit the ten Markdown files.
+- [x] Write and test the reply-rate rule (BR-01 and BR-02).
+- [ ] Set up the server and a health check.
 
 ## First release
 

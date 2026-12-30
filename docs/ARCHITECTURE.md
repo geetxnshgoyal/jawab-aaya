@@ -1,5 +1,7 @@
 # Architecture and data
 
+This is the plan. So far this repository has only the reply-rate rule, in `server/reply-rate.js`. The server, the login and the page come next.
+
 ## Overview
 
 One Node.js program does everything on the server. It sends the pages to the browser, answers the API requests and stores the data in one SQLite file.
@@ -41,7 +43,7 @@ If the reply from the server gets lost, the student presses Save again. The data
 | `POST /api/register` | No | Creates an account and logs in. |
 | `POST /api/login` | No | Logs in. |
 | `POST /api/logout` | Yes | Ends this login. |
-| `GET /api/me` | Yes | Says who is logged in. |
+| `GET /api/me` | No | Says who is logged in, or nobody. |
 | `GET /api/applications` | Yes | Lists my applications. |
 | `POST /api/applications` | Yes | Adds one. |
 | `PATCH /api/applications/:id` | Yes | Changes the status and reply date. |
@@ -59,7 +61,7 @@ If the reply from the server gets lost, the student presses Save again. The data
 
 - One student has many applications. One company has many applications.
 - Deleting a user deletes their sessions and applications. There is no delete account button yet.
-- A company row stays when its last application is deleted. It then shows "Not enough data yet".
+- A company row stays when its last application is deleted, but searches no longer show it.
 
 ## What can go wrong
 

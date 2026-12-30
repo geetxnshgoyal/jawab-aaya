@@ -13,4 +13,11 @@
 
 ## Verification
 
-There is no code yet. Until then, check that links work and that the documents agree with each other.
+Run these before every commit:
+
+```sh
+npm test   # all tests must pass
+git diff   # read every changed line
+```
+
+There is no linter yet.

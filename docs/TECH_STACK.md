@@ -8,7 +8,7 @@
 | Login | Private lists (FR-01) | Own username and password, or Google sign-in | Own username and password | No email is collected. There is no password reset. |
 | Tests | Rules must not break quietly | Node.js test runner, or Jest | Node.js test runner | Nothing to install. |
 
-The only package to install is Express.
+The only package to install will be Express. The code so far needs none.
 
 ## Comparing the two frontends
 
@@ -35,6 +35,7 @@ If "easy to grow later" becomes 35% and "explain every line" drops to 15%, React
 
 ## Evidence
 
-- Planned: run the automated tests for BR-01 to BR-05 and record the result in [Progress](PROGRESS.md).
+- Done: 6 automated tests for BR-01 and BR-02 pass. Run `npm test` to repeat them.
+- Planned: tests for BR-03 to BR-05, once the server exists.
 - Planned: measure NFR-02 with 20,000 made-up applications.
 - Not tested: hosting. SQLite needs a host that keeps files after a restart.
