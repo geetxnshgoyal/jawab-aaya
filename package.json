@@ -1,0 +1,11 @@
+{
+  "name": "jawab-aaya",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An internship tracker that shows which companies reply",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test"
+  }
+}
